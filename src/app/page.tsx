@@ -69,7 +69,7 @@ export default function LandingPage() {
           href: "#contact",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/light-lamp-with-garden-outdoor-view_74190-351.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/light-lamp-with-garden-outdoor-view_74190-351.jpg?_wi=1"
       imageAlt="Guru Landscaping hero"
       mediaAnimation="blur-reveal"
       avatars={[
@@ -130,7 +130,7 @@ export default function LandingPage() {
           href: "#",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/high-angle-man-working-eco-friendly-wind-power-project-with-papers-pencil_23-2148847791.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/high-angle-man-working-eco-friendly-wind-power-project-with-papers-pencil_23-2148847791.jpg?_wi=1"
       imageAlt="Landscape transformation"
     />
   </div>
@@ -153,7 +153,7 @@ export default function LandingPage() {
               imageSrc: "http://img.b2bpic.net/free-photo/young-beautiful-florist-taking-care-flowers-focus-plant_176420-2078.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/light-lamp-with-garden-outdoor-view_74190-351.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/light-lamp-with-garden-outdoor-view_74190-351.jpg?_wi=2",
           imageAlt: "lawn mowing gardening service",
         },
         {
@@ -168,7 +168,7 @@ export default function LandingPage() {
               imageSrc: "http://img.b2bpic.net/free-photo/gardening-concept-with-hands-planting-flower_23-2147673259.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-man-working-eco-friendly-wind-power-project-with-papers-pencil_23-2148847791.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/high-angle-man-working-eco-friendly-wind-power-project-with-papers-pencil_23-2148847791.jpg?_wi=2",
           imageAlt: "lawn mowing gardening service",
         },
         {
@@ -183,7 +183,7 @@ export default function LandingPage() {
               imageSrc: "http://img.b2bpic.net/free-photo/path-way_74190-2125.jpg",
             },
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/middle-aged-best-friends-spending-time-together-outside_23-2148979086.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/middle-aged-best-friends-spending-time-together-outside_23-2148979086.jpg?_wi=1",
           imageAlt: "lawn mowing gardening service",
         },
       ]}
@@ -242,7 +242,7 @@ export default function LandingPage() {
           name: "Mark R.",
           handle: "@mark_r",
           testimonial: "Guru transformed our backyard into a paradise.",
-          imageSrc: "http://img.b2bpic.net/free-photo/middle-aged-best-friends-spending-time-together-outside_23-2148979086.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/middle-aged-best-friends-spending-time-together-outside_23-2148979086.jpg?_wi=2",
         },
         {
           id: "2",
